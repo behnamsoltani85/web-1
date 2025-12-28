@@ -1,0 +1,7 @@
+@import "./meida/setting.css";
+@import "./meida/xs.css" screen and (min-width: 0);
+@import "./meida/sm.css" screen and (min-width: 567px);
+@import "./meida/md.css" screen and (min-width: 768px);
+@import "./meida/lg.css" screen and (min-width: 992px);
+@import "./meida/xl.css" screen and (min-width: 1200px);
+@import "./meida/xxl.css" screen and (min-width: 1400px);
